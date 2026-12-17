@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Employee Sports Day Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Employee Sports Day Registration</h1>
+
+    <p>
+        Welcome to our Annual Employee Sports Day!
+        Register below to participate in your favorite sport.
+    </p>
+
+    <h2>Employee Registration Form</h2>
+    <form id="registrationForm" action="process.php" method="POST" novalidate>
+
+        <label>Full Name:</label>
+        <input type="text" id="full_name" name="full_name">
+        <br><br>
+
+        <label>Employee ID:</label>
+        <input type="text" id="employee_id" name="employee_id">
+        <br><br>
+
+        <label>Email Address:</label>
+        <input type="email" id="email" name="email">
+        <br><br>
+
+        <label>Department:</label>
+        <input type="text" id="department" name="department">
+        <br><br>
+
+        <label>Phone Number:</label>
+        <input type="tel" id="phone" name="phone">
+        <br><br>
+
+        <label>Select Sport:</label>
+
+        <select id="sport" name="sport">
+
+            <option value="">Choose a Sport</option>
+            <option value="Football">Football</option>
+            <option value="Volleyball">Volleyball</option>
+            <option value="Basketball">Basketball</option>
+            <option value="Athletics">Athletics</option>
+            <option value="Tug of War">Tug of War</option>
+            <option value="Badminton">Badminton</option>
+            <option value="Table Tennis">Table Tennis</option>
+
+        </select>
+
+        <br><br>
+
+        <button type="submit">Register Now</button>
+
+    </form>
+<script src="script.js"></script>
+</body>
+</html>

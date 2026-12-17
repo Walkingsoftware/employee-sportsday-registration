@@ -1,0 +1,82 @@
+/* General Page Styling */
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #d4fc79, #96e6a1);
+    margin: 0;
+    padding: 30px;
+}
+
+/* Main Heading */
+
+h1 {
+    text-align: center;
+    color: #145a32;
+    font-size: 32px;
+}
+
+/* Welcome Message */
+
+p {
+    text-align: center;
+    font-size: 18px;
+    color: #333;
+}
+
+/* Form Heading */
+
+h2 {
+    text-align: center;
+    color: #196f3d;
+}
+
+/* Registration Form */
+
+form {
+    background-color: white;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Form Labels */
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 15px;
+    color: #333;
+}
+
+/* Input Fields */
+
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #a84646;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+/* Registration Button */
+
+button {
+    background-color: #67706b;
+    color: white;
+    width: 100%;
+    border: none;
+    padding: 14px;
+    margin-top: 20px;
+    font-size: 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Button Hover Effect */
+
+button:hover {
+    background-color: #145a32;
+}
